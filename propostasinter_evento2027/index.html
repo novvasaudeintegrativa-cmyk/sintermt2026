@@ -6,7 +6,7 @@
 <title>Seja patrocinador | Congresso de Saúde Mental e Longevidade | SINTER-MT</title>
 <meta name="description" content="Proposta comercial da Congresso de Saúde Mental e Longevidade. Coloque sua marca diante dos profissionais que indicam saúde para milhares de pacientes.">
 <meta property="og:title" content="Seja patrocinador da Congresso de Saúde Mental e Longevidade">
-<meta property="og:description" content="Sua marca diante de quem indica saúde para milhares de pacientes. Conheça as cotas.">
+<meta property="og:description" content="Sua marca diante de quem indica saúde para milhares de pacientes. Conheça a cota única.">
 <meta name="theme-color" content="#043672">
 <link rel="icon" type="image/png" href="img/embed_1.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1047,6 +1047,10 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
 .inc-grid .ed{min-height:220px;gap:30px}
 .inc-grid .ed .icb{width:54px;height:54px;border-radius:12px}
 .inc-grid .ed .icb .ic{width:26px;height:26px}
+/* COTA-UNICA: um so cartao de investimento */
+.drawer.unica{grid-template-columns:minmax(0,1fr);max-width:860px;margin-left:auto;margin-right:auto}
+.drawer.unica .dp{margin:0;padding:0 0 26px;border-top:0;border-bottom:1px solid var(--line)}
+.drawer.unica .detail ul{margin-bottom:0}
 @media(max-width:900px){body{padding:0}.panel{border-radius:0;margin:0}}
 @media(max-width:640px){.panel{padding:64px 20px}.hero{padding:112px 20px 56px}.nav{padding:12px 20px}.nav-cta{display:none!important}.nav-links{display:none}}
 </style>
@@ -1101,7 +1105,7 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
       <a href="#numeros">Números</a>
       <a href="#experiencia">2ª Jornada</a>
       <a href="#depoimentos">Depoimentos</a>
-      <a href="#cotas">Cotas</a>
+      <a href="#cotas">Investimento</a>
       <a href="#duvidas">FAQ</a>
     </nav>
     <a class="btn btn-neon nav-cta" href="#cotas">Patrocinar<span class="arr"><svg class="ic"><use href="#i-arr"/></svg></span></a>
@@ -1130,7 +1134,7 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
       <p>Sua marca diante de quem <strong>indica saúde</strong> para milhares de pacientes.</p>
       <div class="ctas">
         <a class="btn btn-neon" data-wa="Olá! Quero ser patrocinador da Congresso de Saúde Mental e Longevidade." href="#">Quero patrocinar<span class="arr"><svg class="ic"><use href="#i-arr"/></svg></span></a>
-        <a class="btn btn-line" href="#cotas">Ver cotas<svg class="ic"><use href="#i-down"/></svg></a>
+        <a class="btn btn-line" href="#cotas">Ver investimento<svg class="ic"><use href="#i-down"/></svg></a>
       </div>
     </div>
   </div>
@@ -1182,10 +1186,10 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
         <span class="tag">O que está incluso</span>
         <h2 class="h2" style="margin-top:22px">Tudo que <span class="hl">sua marca ganha</span> no Congresso em Sinop, MT.</h2>
       </div>
-      <p class="p">Um resumo rápido do que entra nas cotas de patrocínio. O que muda de uma cota para outra está detalhado mais abaixo.</p>
+      <p class="p">Um resumo rápido do que entra na cota única de R$ 5.000.</p>
     </div>
     <div class="ed-grid inc-grid">
-      <div class="ed feature"><div class="top"><span class="icb"><svg class="ic"><use href="#i-store"/></svg></span></div><div><h3>Stand na área premium</h3><p>No fluxo dos participantes, com tamanho conforme a cota.</p></div></div>
+      <div class="ed feature"><div class="top"><span class="icb"><svg class="ic"><use href="#i-store"/></svg></span></div><div><h3>Stand na área premium</h3><p>No fluxo dos participantes, com tamanho a confirmar.</p></div></div>
       <div class="ed"><div class="top"><span class="icb"><svg class="ic"><use href="#i-stage"/></svg></span></div><div><h3>Palestra no palco principal</h3><p>Sua marca falando direto com o auditório.</p></div></div>
       <div class="ed"><div class="top"><span class="icb"><svg class="ic"><use href="#i-yt"/></svg></span></div><div><h3>Vídeo no telão</h3><p>Exibido nos intervalos mais disputados.</p></div></div>
       <div class="ed"><div class="top"><span class="icb"><svg class="ic"><use href="#i-bag"/></svg></span></div><div><h3>Bolsa-brinde e backdrop</h3><p>Sua logo na mão de cada participante e em todas as fotos.</p></div></div>
@@ -1277,7 +1281,7 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
         <ul>
           <li><svg class="ic"><use href="#i-check"/></svg>Stand no fluxo dos participantes</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Logo no backdrop e na bolsa-brinde</li>
-          <li><svg class="ic"><use href="#i-check"/></svg>Vídeo no telão e palestra no palco principal, conforme a cota</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Vídeo no telão e palestra no palco principal</li>
         </ul>
       </div>
       <div class="phase">
@@ -1470,7 +1474,7 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
     </div>
     <div class="cta-strip" style="margin-top:16px">
       <p>Quer a <span class="neon">sua marca</span> nessas fotos?</p>
-      <a class="btn btn-neon" href="#cotas">Ver cotas<span class="arr"><svg class="ic"><use href="#i-down"/></svg></span></a>
+      <a class="btn btn-neon" href="#cotas">Ver investimento<span class="arr"><svg class="ic"><use href="#i-down"/></svg></span></a>
     </div>
   </div>
 </section>
@@ -1552,64 +1556,29 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
   <div class="inner">
     <div class="plans-top">
       <span class="tag">Expositores e patrocinadores</span>
-      <h2 class="h2" style="margin-top:22px">Escolha o tamanho da <span class="neon">sua presença.</span></h2>
-      <p class="p">Cinco formatos de participação, do apoio institucional ao protagonismo total. Todas as cotas podem ser ajustadas em uma conversa com a nossa equipe.</p>
+      <h2 class="h2" style="margin-top:22px">Uma cota única, <span class="neon">com direito a tudo.</span></h2>
+      <p class="p">Um só valor para expositores e patrocinadores, com todos os benefícios do Congresso.</p>
     </div>
 
-    <div class="drawer">
-      <div>
-        <h3 class="cy">Escolha a sua cota.</h3>
-        <div class="plan-list" role="tablist" aria-label="Cotas de patrocínio" id="planList"></div>
-      </div>
-      <div class="detail" id="planDetail" role="tabpanel" aria-live="polite"></div>
-    </div>
-
-    <div class="compare-wrap">
-      <table class="compare">
-        <caption>O que muda de uma cota para outra</caption>
-        <thead>
-          <tr><th scope="col">Benefício</th><th scope="col" class="d">Diamond</th><th scope="col">Master</th><th scope="col">Gold</th><th scope="col">Silver</th><th scope="col">Apoio</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Espaço de stand</td><td class="d">8x6 m, área premium vermelha</td><td>6x4 m, área premium</td><td>4x2 m, área premium</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Ingressos para a equipe</td><td class="d">5, nos três dias</td><td>4, acesso total</td><td>4, acesso total</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Ingressos para clientes</td><td class="d">20 Standard</td><td>15</td><td>5</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Palestra no palco principal</td><td class="d">2 de 50 min</td><td>1 de 50 min</td><td class="no">Não</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Indicação de palestrantes</td><td class="d">Até 3</td><td class="no">Não</td><td class="no">Não</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Vídeo no telão</td><td class="d">Até 45 s</td><td>Até 30 s</td><td class="no">Não</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Logo no backdrop</td><td class="d">Em destaque</td><td class="y">Sim</td><td class="y">Sim</td><td class="y">Sim</td><td>Seção “Apoio”</td></tr>
-          <tr><td>Logo na bolsa-brinde</td><td class="d">Sim</td><td class="y">Sim</td><td class="no">Não</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Logo em todos os materiais oficiais</td><td class="d">Sim</td><td class="no">Não</td><td class="no">Não</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Jantar com os mentores</td><td class="d">Patrocinador e palestrantes</td><td>Para 6 pessoas</td><td class="no">Não</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Hospedagem</td><td class="d">3 noites, suíte casal</td><td class="no">Não</td><td class="no">Não</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr><td>Passeio na Chapada dos Guimarães</td><td class="d">Privativo</td><td class="no">Não</td><td class="no">Não</td><td class="tbd">a definir</td><td class="no">Não</td></tr>
-          <tr class="total"><td>Investimento</td><td class="d">R$ 56.000</td><td>R$ 29.000</td><td>R$ 12.900</td><td class="tbd">em breve</td><td>R$ 3.900</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="extras">
-      <div class="diamond-only">
-        <span class="tag" style="border-color:rgba(2,28,57,.25);color:var(--ink)">Exclusivo da cota Diamond</span>
-        <h3 style="margin-top:20px">Uma experiência que a sua marca não encontra em outro evento do estado.</h3>
-        <div class="do-grid">
-          <div><svg class="ic"><use href="#i-hotel"/></svg><strong>3 noites de hotel</strong><span>Suíte casal em hotel próximo ao evento.</span></div>
-          <div><svg class="ic"><use href="#i-dinner"/></svg><strong>Jantar com os mentores</strong><span>Para o patrocinador, seus palestrantes e os mentores da Jornada.</span></div>
-          <div><svg class="ic"><use href="#i-mountain"/></svg><strong>Chapada dos Guimarães</strong><span>Passeio privativo com guias experientes, na segunda-feira após o evento.</span></div>
-          <div><svg class="ic"><use href="#i-speaker"/></svg><strong>Até 3 palestrantes</strong><span>Após aprovação do comitê científico. Hospedagem por conta do evento, passagens por conta do patrocinador.</span></div>
+    <div class="drawer unica">
+      <div class="detail">
+        <div class="dp">
+          <div><small>Investimento · valor único</small><b>R$ 5.000</b></div>
+          <a class="btn btn-neon" data-wa="Olá! Quero garantir a cota de R$ 5.000 do Congresso de Saúde Mental e Longevidade." href="#">Quero essa cota<span class="arr"><svg class="ic"><use href="#i-arr"/></svg></span></a>
         </div>
-      </div>
-      <div class="pay-col">
-        <div class="pay">
-          <span class="tag">Formas de pagamento</span>
-          <p class="big">15% <small>de desconto no Pix à vista na cota Diamond</small></p>
-          <p style="margin-top:14px"><strong>Master, Gold, Silver e Apoio:</strong> 10% de desconto no Pix à vista.<br><strong>Todas as cotas:</strong> cartão de crédito em até 4x.</p>
-        </div>
-        <div class="custom">
-          <b>Quer um formato sob medida?</b>
-          <p>Montamos o pacote junto com você, de acordo com os objetivos da sua marca.</p>
-          <a class="btn btn-ink" data-wa="Olá! Quero montar um pacote de patrocínio sob medida para o Congresso." href="#" style="align-self:flex-start">Montar pacote<span class="arr"><svg class="ic"><use href="#i-arr"/></svg></span></a>
-        </div>
+        <ul>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Stand na área premium, em localização privilegiada (tamanho a confirmar)</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>2 palestras de 50 min no palco principal</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Indicação de até 3 palestrantes, com aprovação do comitê científico</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>5 ingressos para a equipe atuar no stand nos três dias</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>20 ingressos Standard para distribuir ao seu público</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Vídeo institucional de até 45 s no telão nos intervalos principais</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Logo em destaque no backdrop e na bolsa-brinde</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Logomarca em todos os materiais oficiais</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>3 noites em suíte casal no hotel próximo ao evento</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Jantar exclusivo com os mentores do Congresso</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>Passeio privativo na Chapada dos Guimarães</span></li>
+        </ul>
       </div>
     </div>
   </div>
@@ -1630,9 +1599,9 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
         <address><svg class="ic"><use href="#i-pin"/></svg>Sinop/MT · endereço do local em breve</address>
       </div>
       <ol class="steps">
-        <li><span class="n">1</span><div><strong>Fale com a nossa equipe</strong><span>Pelo WhatsApp, com a cota que mais combina com você.</span></div></li>
+        <li><span class="n">1</span><div><strong>Fale com a nossa equipe</strong><span>Pelo WhatsApp, para garantir a sua cota.</span></div></li>
         <li><span class="n">2</span><div><strong>Agende uma reunião</strong><span>Apresentamos os detalhes e tiramos todas as dúvidas.</span></div></li>
-        <li><span class="n">3</span><div><strong>Personalize e garanta</strong><span>Ajustamos o pacote e reservamos o seu espaço.</span></div></li>
+        <li><span class="n">3</span><div><strong>Garanta o seu espaço</strong><span>Confirmamos os detalhes e reservamos o seu lugar.</span></div></li>
       </ol>
     </div>
   </div>
@@ -1665,12 +1634,10 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
       <p class="p" style="margin-top:18px">Não achou a sua resposta? A equipe responde pelo WhatsApp.</p>
     </div>
     <div class="faq" style="margin-top:0">
-      <details><summary>Posso montar um pacote diferente das cotas?<span class="round"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Sim. Todas as cotas podem ser ajustadas, e também montamos um formato sob medida de acordo com os objetivos da sua marca.</p></details>
-      <details><summary>Quais são as formas de pagamento?<span class="round"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Pix à vista com 15% de desconto na cota Diamond e 10% nas demais, ou cartão de crédito em até 4x.</p></details>
-      <details><summary>Posso indicar palestrantes da minha marca?<span class="round"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Na cota Diamond, você indica até 3 palestrantes, que passam pela aprovação do comitê científico. A hospedagem fica por conta do evento e as passagens aéreas por conta do patrocinador. Na Master, a marca tem uma palestra de 50 minutos.</p></details>
+      <details><summary>Quais são as formas de pagamento?<span class="round"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Fale com a nossa equipe pelo WhatsApp para conhecer as formas de pagamento.</p></details>
+      <details><summary>Posso indicar palestrantes da minha marca?<span class="round"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Sim. A cota dá direito a indicar até 3 palestrantes, que passam pela aprovação do comitê científico. A hospedagem fica por conta do evento e as passagens aéreas por conta do patrocinador.</p></details>
       <details><summary>A minha marca aparece no Sintercast?<span class="round"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Na 3ª edição, o podcast terá espaço para marcas parceiras e seus especialistas. Fale com a equipe para entender como isso entra no seu pacote.</p></details>
       <details><summary>Quando e onde será o Congresso?<span class="round"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>Em abril de 2027, em Sinop/MT, com três dias de programação. O local exato será divulgado em breve.</p></details>
-      <details><summary>Quantas cotas Diamond existem?<span class="round"><svg class="ic"><use href="#i-plus"/></svg></span></summary><p>As vagas da cota Diamond são limitadas. Consulte a disponibilidade com a nossa equipe.</p></details>
     </div>
   </div>
 </section>
@@ -1712,7 +1679,6 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
 /* ===================== CONFIGURAÇÃO =====================
    WHATSAPP: número que os botões abrem (DDI + DDD + número, só dígitos).
    SHORTS: links dos YouTube Shorts com depoimentos, entre aspas e separados por vírgula.
-   COTAS: para preencher a Silver, edite o bloco "silver" abaixo.
 =========================================================== */
 const CONFIG = {
   WHATSAPP: "5565993356566",
@@ -1726,25 +1692,6 @@ const CONFIG = {
   SHORTS: []
 };
 
-const COTAS = [
-  { id:"diamond", nome:"Diamond", resumo:"Protagonismo absoluto", preco:"R$ 56.000", selo:"Vagas limitadas",
-    desc:"O conjunto de benefícios mais completo e exclusivo do Congresso: máxima visibilidade, conforto e experiências diferenciadas.",
-    itens:["Stand 8x6 m na área premium vermelha, em localização privilegiada","2 palestras de 50 min no palco principal","Indicação de até 3 palestrantes, com aprovação do comitê científico","5 ingressos para a equipe atuar no stand nos três dias","20 ingressos Standard para distribuir ao seu público","Vídeo institucional de até 45 s no telão nos intervalos principais","Logo em destaque no backdrop e na bolsa-brinde","Logomarca em todos os materiais oficiais","3 noites em suíte casal no hotel próximo ao evento","Jantar exclusivo com os mentores da Jornada","Passeio privativo na Chapada dos Guimarães"] },
-  { id:"master", nome:"Master", resumo:"Alta exposição e palco", preco:"R$ 29.000",
-    desc:"Para marcas que querem alta exposição, palco e relacionamento próximo com quem lidera o setor.",
-    itens:["Stand 6x4 m na área premium","Palestra de 50 min","4 ingressos de acesso total para a equipe","15 ingressos para clientes","Logo no backdrop e na bolsa-brinde","Vídeo de até 30 s no telão","Jantar exclusivo para 6 pessoas com os mentores"] },
-  { id:"gold", nome:"Gold", resumo:"Presença forte na feira", preco:"R$ 12.900",
-    desc:"Para marcas que querem presença forte na feira e contato direto com o público.",
-    itens:["Stand 4x2 m na área premium","4 ingressos de acesso total para a equipe","5 ingressos para clientes","Logo no backdrop"] },
-  /* EDITAR SILVER: troque preco, desc e itens quando tiver as informações */
-  { id:"silver", nome:"Silver", resumo:"Entrada estratégica", preco:"Em breve", embreve:true,
-    desc:"Entrada estratégica na feira de expositores, para empresas que querem começar a se posicionar na saúde integrativa.",
-    itens:["Espaço na área de expositores","Ingressos para a equipe","Logo no backdrop","Detalhes com a nossa equipe"] },
-  { id:"apoio", nome:"Apoio", resumo:"Marca associada ao evento", preco:"R$ 3.900",
-    desc:"Para marcas que querem associar a sua imagem ao maior encontro de práticas integrativas de Mato Grosso.",
-    itens:["Logo no backdrop de expositores, na seção “Apoio à realização”"] }
-];
-
 const wa = msg => "https://wa.me/" + CONFIG.WHATSAPP + "?text=" + encodeURIComponent(msg);
 const svg = id => '<svg class="ic"><use href="#' + id + '"/></svg>';
 
@@ -1756,30 +1703,7 @@ function bindWa(root){
 }
 bindWa(document);
 
-/* Seletor de cotas */
-const list = document.getElementById("planList");
-const detail = document.getElementById("planDetail");
-function showPlan(id){
-  const c = COTAS.find(x => x.id === id);
-  list.querySelectorAll(".plan").forEach(b => b.setAttribute("aria-selected", b.dataset.id === id ? "true" : "false"));
-  const msg = c.embreve ? "Olá! Quero saber os detalhes da cota " + c.nome + " do Congresso." : "Olá! Tenho interesse na cota " + c.nome + " do Congresso.";
-  detail.innerHTML =
-    '<div class="dt"><div><div class="dn">' + c.nome + '</div><p class="dd">' + c.desc + '</p></div>' +
-    (c.selo ? '<span class="tag neon-t">' + c.selo + '</span>' : '') + '</div>' +
-    '<ul>' + c.itens.map(i => '<li>' + svg("i-check") + '<span>' + i + '</span></li>').join("") + '</ul>' +
-    '<div class="dp' + (c.embreve ? ' soon' : '') + '"><div><small>Investimento</small><b>' + c.preco + '</b></div>' +
-    '<a class="btn btn-neon" data-wa="' + msg + '" href="#">' + (c.embreve ? 'Consultar' : 'Quero essa cota') + '<span class="arr">' + svg("i-arr") + '</span></a></div>';
-  bindWa(detail);
-}
-COTAS.forEach((c, i) => {
-  const b = document.createElement("button");
-  b.className = "plan"; b.type = "button"; b.dataset.id = c.id;
-  b.setAttribute("role","tab");
-  b.innerHTML = '<span><b>' + c.nome + (c.selo ? '<span class="badge">Mais completa</span>' : '') + '</b><small>' + c.resumo + '</small></span><span class="pr">' + c.preco + '</span>';
-  b.addEventListener("click", () => showPlan(c.id));
-  list.appendChild(b);
-});
-showPlan("diamond");
+
 
 /* Depoimentos em vídeo */
 function ytId(url){
