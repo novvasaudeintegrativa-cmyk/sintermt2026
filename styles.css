@@ -922,3 +922,22 @@ h2 .verde { color: var(--gold); }
 .vsl__play { border-radius: 18px; }
 .gallery__arrow { border-radius: 12px; }
 .whatsapp-float { border-radius: 16px; }
+
+/* HOTEL: hotel oficial do Congresso */
+.htl-topo{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin-top:44px;align-items:stretch}
+.htl-foto{margin:0;border-radius:14px;overflow:hidden;background:#021c39}
+.htl-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.htl-capa{min-height:420px}
+.htl-card{background:#0b3f78;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:clamp(26px,3vw,40px);color:#fff;display:flex;flex-direction:column;gap:18px;text-align:left}
+.htl-nome{font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(34px,3.6vw,50px);line-height:1;text-transform:uppercase;margin:0}
+.htl-end{margin:0;font-size:15px;line-height:1.6}
+.htl-lista{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
+.htl-lista li{display:flex;gap:10px;align-items:flex-start}
+.htl-lista svg{width:18px;height:18px;flex:none;margin-top:3px;color:oklch(0.80 0.135 165)}
+.htl-botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+.htl-contato{margin:0;font-size:14px;line-height:1.6}
+.htl-contato a{color:oklch(0.80 0.135 165);font-weight:600}
+.htl-galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.htl-galeria .htl-foto{aspect-ratio:3/2}
+.htl-credito{margin:12px 0 0;font-size:12px;color:#fff;text-align:right}
+@media(max-width:900px){.htl-topo{grid-template-columns:1fr}.htl-capa{min-height:260px}.htl-galeria{grid-template-columns:repeat(2,1fr);gap:10px}}

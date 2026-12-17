@@ -1051,6 +1051,24 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
 .drawer.unica{grid-template-columns:minmax(0,1fr);max-width:860px;margin-left:auto;margin-right:auto}
 .drawer.unica .dp{margin:0;padding:0 0 26px;border-top:0;border-bottom:1px solid var(--line)}
 .drawer.unica .detail ul{margin-bottom:0}
+/* HOTEL: hotel oficial do Congresso */
+.htl-topo{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin-top:44px;align-items:stretch}
+.htl-foto{margin:0;border-radius:14px;overflow:hidden;background:#021c39}
+.htl-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.htl-capa{min-height:420px}
+.htl-card{background:#0b3f78;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:clamp(26px,3vw,40px);color:#fff;display:flex;flex-direction:column;gap:18px;text-align:left}
+.htl-nome{font-family:"Bebas Neue",Impact,sans-serif;font-size:clamp(34px,3.6vw,50px);line-height:1;text-transform:uppercase;margin:0}
+.htl-end{margin:0;font-size:15px;line-height:1.6}
+.htl-lista{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
+.htl-lista li{display:flex;gap:10px;align-items:flex-start}
+.htl-lista svg{width:18px;height:18px;flex:none;margin-top:3px;color:oklch(0.80 0.135 165)}
+.htl-botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+.htl-contato{margin:0;font-size:14px;line-height:1.6}
+.htl-contato a{color:oklch(0.80 0.135 165);font-weight:600}
+.htl-galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.htl-galeria .htl-foto{aspect-ratio:3/2}
+.htl-credito{margin:12px 0 0;font-size:12px;color:#fff;text-align:right}
+@media(max-width:900px){.htl-topo{grid-template-columns:1fr}.htl-capa{min-height:260px}.htl-galeria{grid-template-columns:repeat(2,1fr);gap:10px}}
 @media(max-width:900px){body{padding:0}.panel{border-radius:0;margin:0}}
 @media(max-width:640px){.panel{padding:64px 20px}.hero{padding:112px 20px 56px}.nav{padding:12px 20px}.nav-cta{display:none!important}.nav-links{display:none}}
 </style>
@@ -1575,7 +1593,7 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
           <li><svg class="ic"><use href="#i-check"/></svg><span>Vídeo institucional de até 45 s no telão nos intervalos principais</span></li>
           <li><svg class="ic"><use href="#i-check"/></svg><span>Logo no backdrop, como todos os expositores, e na bolsa-brinde</span></li>
           <li><svg class="ic"><use href="#i-check"/></svg><span>Logomarca em todos os materiais oficiais</span></li>
-          <li><svg class="ic"><use href="#i-check"/></svg><span>3 noites em suíte casal no hotel próximo ao evento</span></li>
+          <li><svg class="ic"><use href="#i-check"/></svg><span>3 noites em suíte casal no Ucayali Hotel</span></li>
           <li><svg class="ic"><use href="#i-check"/></svg><span>Jantar exclusivo com os mentores do Congresso</span></li>
         </ul>
       </div>
@@ -1584,6 +1602,43 @@ body{background:var(--paper);color:#fff;font-size:18px;line-height:1.65;padding:
 </section>
 
 <!-- 15. LOCAL E PASSOS -->
+<!-- HOTEL OFICIAL -->
+<section class="panel dark" id="hotel">
+  <div class="inner">
+    <span class="tag">Hotel oficial</span>
+    <h2 class="h2" style="margin-top:22px">Hospedagem no <span class="neon">Ucayali Hotel</span>, em Sinop, MT.</h2>
+  <div class="htl-topo">
+    <figure class="htl-foto htl-capa"><img src="../img/hotel/fachada.jpg" alt="Fachada do Ucayali Hotel com fonte e jardim" loading="lazy"></figure>
+    <div class="htl-card">
+      <p class="htl-nome">Ucayali Hotel</p>
+      <p class="htl-end">Av. das Figueiras, 180 · Setor Industrial<br>Sinop/MT · CEP 78557-097</p>
+      <ul class="htl-lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Café da manhã cortesia</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Wi-Fi cortesia</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Piscina e área de lazer</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Restaurante Aruanã</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Suítes com hidromassagem e sacada</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Estacionamento conforme disponibilidade</span></li>
+      </ul>
+      <div class="htl-botoes">
+        <a class="btn btn-neon" href="https://ucayali.com.br/" target="_blank" rel="noopener">Reservar no site do hotel</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Ucayali+Hotel+Av.+das+Figueiras+180+Sinop+MT" target="_blank" rel="noopener">Ver no mapa</a>
+      </div>
+      <p class="htl-contato">Reservas: <a href="tel:+556635171212">(66) 3517-1212</a> · <a href="mailto:reservas@ucayali.com.br">reservas@ucayali.com.br</a></p>
+    </div>
+  </div>
+  <div class="htl-galeria">
+    <figure class="htl-foto "><img src="../img/hotel/quarto.jpg" alt="Apartamento com cama de casal no Ucayali Hotel" loading="lazy"></figure>
+    <figure class="htl-foto "><img src="../img/hotel/suite.jpg" alt="Banheiro de suíte com hidromassagem" loading="lazy"></figure>
+    <figure class="htl-foto "><img src="../img/hotel/piscina.jpg" alt="Piscina do hotel iluminada à noite" loading="lazy"></figure>
+    <figure class="htl-foto "><img src="../img/hotel/cafe.jpg" alt="Mesa do café da manhã do hotel" loading="lazy"></figure>
+    <figure class="htl-foto "><img src="../img/hotel/lobby.jpg" alt="Lobby do Ucayali Hotel" loading="lazy"></figure>
+    <figure class="htl-foto "><img src="../img/hotel/recepcao.jpg" alt="Escadaria e saguão do hotel" loading="lazy"></figure>
+  </div>
+  <p class="htl-credito">Fotos: Ucayali Hotel</p>
+  </div>
+</section>
+
 <section class="panel alt" id="local">
   <div class="inner">
     <span class="tag">Como participar</span>
